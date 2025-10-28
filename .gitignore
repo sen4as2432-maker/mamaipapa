@@ -1,0 +1,19 @@
+# Virtual environment
+ivan_ivanov/
+
+# Configuration files
+config.py
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
